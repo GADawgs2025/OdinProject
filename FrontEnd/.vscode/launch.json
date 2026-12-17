@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Debug Odin Library",
+      "file": "/Users/haileightaylor/OdinProject/FrontEnd/JavaScript-Course/Library/index.html"
+    }
+  ]
+}
