@@ -1,0 +1,128 @@
+:root{
+    --color-bg: #f5f3ef;
+    --color-border: #e2ded6;
+    --color-card-bg:white;
+    --color-genre-theology:lightgreen;
+    --color-genre-nonFiction:lightblue;
+    --color-genre-fiction:rgb(212, 134, 95);
+
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+/*TOP GRID:*/
+.grid-container{
+    display:grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+    min-height: 100vh;
+}
+
+.grid-header{
+    border: 2px solid blue;
+    padding:20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.add-btn{
+    font-size: 1rem;
+    padding: 0.5rem;
+}
+
+.add-form {
+  margin: auto;
+  /* Remove any top, left, or position properties if present */
+}
+
+.library-form{
+    display: flex;
+    flex-direction: column;
+    gap:.5rem;
+    padding: .5rem;
+}
+
+/*BOTTOM GRID:*/
+.grid-content{
+    border: 1px solid rgb(6, 214, 6);
+    background-color: var(--color-bg);
+}
+.card-container{
+    border: 1px solid rgb(230, 4, 8);
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px,1fr));
+    gap:40px;
+    padding:30px;
+}
+.card{
+    border: 1px solid var(--color-border);
+    display: grid;
+    grid-template-columns: .4rem 1fr;
+    gap:1rem;
+    border-radius: .4rem;
+    background-color: var(--color-card-bg);
+}
+.card genre-default{
+    background-color: aqua;
+}
+
+.genre-theology{
+    background-color: var(--color-genre-theology);
+}
+.genre-fiction{
+    background-color: var(--color-genre-fiction);
+}
+.genre-nonfiction{
+    background-color: var(--color-genre-nonFiction);
+}
+
+.card .right-card{
+    padding: 1rem;
+    border-left-color: aqua;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap:.8rem;
+}
+
+/* Base style for the status text */
+.card-status {
+  font-size: 0.95rem;
+  margin: 8px 0;
+}
+
+/* Styles applied when the book is read */
+.status-read {
+  color: #2f855a; /* Forest Green */
+  font-weight: 600;
+}
+
+/* Styles applied when the book is not read yet */
+.status-unread {
+  color: #c53030; /* Deep Crimson Red */
+  font-weight: 500;
+  font-style: italic;
+}
+.card .card-btn-container{
+
+    display:flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    /*
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    */
+    gap:.8rem;
+}
+
+.card .card-btn{
+    padding:1rem;
+    
+}
+

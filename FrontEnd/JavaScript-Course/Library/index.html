@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset = "UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Library</title>
+        <script src="library-class.js" defer></script>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="grid-container">
+            <div class="grid-header">
+                <h1 class="header-title">Book Library</h1>
+                <button class="add-btn btn" type="button">Add +</button>
+            </div>
+            <div class="grid-content">
+                <div class="card-container">
+                    <div class="card">
+                        <!--Left/Right Side of Card (Grid). Left: Display Color based upon Genre...-->
+                        <div class="left-card"></div>
+                        <div class="right-card">
+                            <h2 class = "card-title">Title</h2>
+                            <p class = "card-author">Author</p>
+                            <p class = "card-pageNumber">Page #</p>
+                            <p class = "card-status">Status</p>
+                            <div class = "card-btn-container">
+                                <button class="remove-btn card-btn btn" type="button">Remove</button>
+                                <button class="read-btn card-btn btn" type="button">Read</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <!--Left/Right Side of Card (Grid). Left: Display Color based upon Genre...-->
+                        <div class="left-card"></div>
+                        <div class="right-card">
+                            <h2>Title</h2>
+                            <p>Author</p>
+                            <p>Page #</p>
+                            <p class ="card-status">Status</p>
+                            <div class = "card-btn-container">
+                                <button class="remove-btn card-btn btn" type="button">Remove</button>
+                                <button class="read-btn card-btn btn" type="button">Read</button>
+                            </div>
+                        </div>
+                    </div>             
+                </div>
+
+            </div>
+        </div>
+        <dialog class="add-form">
+            <form class="library-form">
+                <div class = "form-child">
+                    <label class ="field" for = "title">Title:</label>
+                    <!--name value is what will be stored for the input value for an object (Parse that object to 
+                    display onto the card...)-->
+                    <input type="text" id="title" name ="title" placeholder="Enter Title..." required/>
+                </div>
+                <div class = "form-child">
+                    <label class ="field" for = "author">Author:</label>
+                    <!--name value is what will be stored for the input value for an object (Parse that object to 
+                    display onto the card...)-->
+                    <input type="text" id="author" name ="author" placeholder="Enter Author Name..." required/>
+                </div>
+                <div class = "form-child">
+                    <label class = "field" for = "pageNumber">Number of Pages:</label>
+                    <!--name value is what will be stored for the input value for an object (Parse that object to 
+                    display onto the card...)-->
+                    <input type="text" id="pageNumber" name ="pageNumber" placeholder="Enter # of Pages..." required/>
+                </div>
+                <div class = "form-child">
+                    <label class="field field-checkbox">
+                        <input type="checkbox" name="read">
+                        <span>I have read this book</span>
+                    </label>
+                </div>
+                <div class = "form-child">
+                    <label class="field" for="genre-select">Choose Genre:</label>
+                    <select name="genre" id="genre-select" required>
+                        <option value="">--Please choose an option--</option>
+                        <option value="nonFiction" name="nonFiction">Non-fiction</option>
+                        <option value="fiction" name="fiction">Fiction</option>
+                        <option value="theology" name="theology">Theology</option>
+                    </select>
+                </div>
+                <div class="form-actions">
+                    <button type="button" id="form-close">CLOSE</button>
+                    <button type="submit" id="form-submit">SUBMIT</button>
+                </div>
+            </form>
+        </dialog>
+    </body>
+</html>
