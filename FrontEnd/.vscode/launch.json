@@ -6,6 +6,12 @@
       "request": "launch",
       "name": "Debug Odin Library",
       "file": "/Users/haileightaylor/OdinProject/FrontEnd/JavaScript-Course/Library/index.html"
+    },
+    {
+      "type": "chrome",
+      "name": "http://127.0.0.1:3000/JavaScript-Course/TicTacToe/index.html",
+      "request": "launch",
+      "url": "http://127.0.0.1:3000/JavaScript-Course/TicTacToe/index.html"
     }
   ]
 }
